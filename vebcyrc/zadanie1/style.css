@@ -1,0 +1,233 @@
+.drink-layout {
+  font-family: 'Georgia', serif;
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  max-width: 900px;
+  margin: 30px auto;
+  padding: 25px;
+}
+.drink-text {
+font-family: 'Georgia', serif;
+  flex: 1;
+}
+.drink-title {
+  font-family: 'Georgia', serif;
+  color: #8a2be2;
+  margin-top: 0;
+  margin-bottom: 15px;
+  font-size: 24px;
+}
+.drink-description {
+  font-family:'Georgia', serif;
+  line-height: 1.6;
+  margin-bottom: 20px;
+  color: #4a3a5a;
+}
+.section-title {
+  font-family: 'Georgia', serif;
+  color: #9370db;
+  margin-bottom: 10px;
+  font-size: 18px;
+  border-left: 3px solid #8a2be2;
+  padding-left: 10px;
+}
+.drink-list {
+  font-family: 'Georgia', serif;
+  line-height: 1.5;
+  margin-left: 20px;
+  margin-bottom: 20px;
+  padding-left: 0;
+}
+.drink-card li {
+  font-family: 'Georgia', serif;
+  margin-bottom: 8px;
+  color: #555;
+}
+
+.drink-info {
+  font-family: 'Georgia', serif;
+  display: flex;
+  justify-content: space-between;
+  font-weight: bold;
+  color: #8a2be2;
+  font-size: 16px;
+  border-top: 1px solid #e6e0f0;
+  padding-top: 15px;
+}
+.info-item {
+  flex: 1;
+}
+.drink-image {
+  font-family: 'Georgia', serif;
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.drink-image img {
+  width: 100%;
+  max-width: 400px;
+  height: auto;
+  border-radius: 12px;
+  box-shadow: 0 8px}
+.drink-card {
+  font-family: 'Georgia', serif;
+  max-width: 600px;
+  margin: 30px auto;
+  padding: 25px;
+  background: #fff8f0;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+.drink-card-1 {
+  font-family: 'Georgia', serif;
+  max-width: 600px;
+  margin: 30px auto;
+  padding: 18px;
+  background: #a398a9;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+.drink-card-2{
+  font-family: 'Georgia', serif;
+  max-width: 600px;
+  margin: 30px auto;
+  padding: 23px;
+  background: #534b57;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+.drink-title {
+  font-family: 'Georgia', serif;
+  color: #8b4513;
+  margin-top: 0;
+  margin-bottom: 15px;
+  font-size: 24px;
+}
+.drink-description, .drink-inspiration {
+  color: #5a4a42;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+.section-title {
+  color: #a0522d;
+  margin-bottom: 10px;
+  font-size: 18px;
+}
+.drink-list {
+  color: #67452f;
+  line-height: 1.5;
+  margin-left: 20px;
+  margin-bottom: 20px;
+  padding-left: 0;
+}
+.drink-list li {
+  margin-bottom: 5px;
+}
+.drink-info {
+  display: flex;
+  justify-content: space-between;
+  font-weight: bold;
+  color: #8b4513;
+}
+.info-item {
+  flex: 1;
+}
+.my-text {
+font-family: 'Roboto', sans-serif;
+  font-size: 16px;
+  color: #4a290e; 
+}
+.my-text1-1 {
+      font-family: 'Georgia', serif;
+      font-size: 18px;
+      color: #2d1909;
+      font-weight: bold;
+      display: flex;
+  
+    }
+.my-text-1 {
+  font-family: 'Georgia', serif;
+  font-size: 18px;
+  color: #2d1909;
+  font-weight: bold;
+  line-height: 1.6;
+}
+.my-text-1 p {
+  margin-bottom: 15px;
+}
+.hero-with-overlay {
+  background: 
+    linear-gradient(rgba(114, 80, 68, 0.5), rgba(0, 0, 0, 0.3)),
+    url('https://cdn.qwenlm.ai/output/8e306b5b-72ba-4319-a648-ae74c5075865/t2i/d4bc46be-8042-4fa9-88bc-f29e1ad8c8f9/b3cd8f8a-b2d2-40ac-9d17-40334bf03d4f.png?key=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJyZXNvdXJjZV91c2VyX2lkIjoiOGUzMDZiNWItNzJiYS00MzE5LWE2NDgtYWU3NGM1MDc1ODY1IiwicmVzb3VyY2VfaWQiOiJiM2NkOGY4YS1iMmQyLTQwYWMtOWQxNy00MDMzNGJmMDNkNGYiLCJyZXNvdXJjZV9jaGF0X2lkIjpudWxsfQ.KRakIoZHop1owvn2ilxdBHTjtOZAleCQjSf4Xn45vn0&amp;x-oss-process=image/resize,m_mfit,w_450,h_450');
+  background-size: cover;
+  background-position: center;
+  height: 600px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: rgb(234, 183, 138);
+}
+.drink-card {
+  font-family: 'Georgia', serif;
+  max-width: 600px;
+  margin: 30px auto;
+  padding: 25px;
+  background: #fff8f0;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+.footer {
+  background: #654321; /* Тёмно‑коричневый */
+  color: #f8f6f3; /* Светлый текст */
+  padding: 40px 20px;
+  text-align: center;
+  font-family: 'Georgia', serif;
+}
+
+.footer-container {
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.footer-title {
+  margin-top: 0;
+  font-size: 22px;
+  color: #fff9f5;
+}
+
+.contact-info {
+  margin: 20px 0;
+}
+
+.contact-item {
+  margin: 12px 0;
+  font-size: 16px;
+}
+
+.contact-item a {
+  color: #f8f6f3;
+  text-decoration: none;
+}
+
+.contact-item a:hover {
+  text-decoration: underline;
+}
+
+.social-links {
+  margin: 25px 0;
+}
+
+.social-title {
+  margin: 15px 0 10px;
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.copyright {
+  margin-top: 20px;
+  font-size: 14px;
+  color: #d4c8b8; /* Чуть более светлый оттенок */
+}
